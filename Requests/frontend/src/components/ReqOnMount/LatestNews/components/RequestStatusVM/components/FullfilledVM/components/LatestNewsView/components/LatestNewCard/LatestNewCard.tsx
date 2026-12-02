@@ -1,9 +1,8 @@
-import React from "react";
 import type {LatestNewsType} from "../../../../../../../../hooks/useApiRequestor/types";
 import {format} from "date-fns/format";
 import styles from "./styles.module.css";
 
-export const LatestNewCard: React.FC<LatestNewsType> = (props) => {
+export const LatestNewCard = (props:LatestNewsType) => {
     const {pubDate, title, leadText, id} = props;
     const formattedDate = format(pubDate,'yyyy-MM-dd');
 

@@ -1,8 +1,7 @@
-import React from "react";
 import type {LatestNewsViewPropsType} from "./types";
 import {LatestNewCard} from "./components/LatestNewCard";
 
-export const LatestNewsView: React.FC<LatestNewsViewPropsType> = (props) => {
+export const LatestNewsView = (props:LatestNewsViewPropsType) => {
     const {latestNews} = props;
 
     return (

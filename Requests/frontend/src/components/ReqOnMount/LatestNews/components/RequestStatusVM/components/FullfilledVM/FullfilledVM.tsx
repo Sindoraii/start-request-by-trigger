@@ -1,16 +1,16 @@
-import React, {useContext} from "react";
+import  {useContext} from "react";
 import {LatestNewsRawDataContext} from "../../../../commons/contexts";
 import {EmptyView} from "./components/EmptyView";
 import {LatestNewsView} from "./components/LatestNewsView";
 import {latestNewsValidator} from "./utils/latestNewsValidator";
-import {TechicalErrorView} from "./components/TechicalErrorView";
+import {TechnicalErrorView} from "./components/TechnicalErrorView";
 
-export const FullfilledVM: React.FC = () => {
+export const FullfilledVM = () => {
     const latestNewsRawData = useContext(LatestNewsRawDataContext);
     const isValidData = latestNewsValidator(latestNewsRawData)
 
     if (!isValidData) {
-        return <TechicalErrorView/>
+        return <TechnicalErrorView/>
     }
 
     if (!latestNewsRawData.length) {

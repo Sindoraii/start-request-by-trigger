@@ -1,6 +1,4 @@
-import * as React from "react";
-
-export const DefaultView: React.FC = () => {
+export const DefaultView = () => {
     return (
         <p>Do you want a good article for you?</p>
     )
