@@ -1,0 +1,1 @@
+export {LatestNewCard} from "./LatestNewCard";

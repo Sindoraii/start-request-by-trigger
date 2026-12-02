@@ -1,0 +1,1 @@
+export {TechicalErrorView} from "./TechicalErrorView";
