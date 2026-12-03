@@ -1,8 +1,8 @@
-import React, {useContext} from "react";
+import {useContext} from "react";
 import type {ErrorViewPropsType} from "./types";
 import {RetryContext} from "../../../../commons/contexts";
 
-export const ErrorView: React.FC<ErrorViewPropsType> = (props) => {
+export const ErrorView = (props:ErrorViewPropsType) => {
     const {error} = props;
     const retryHandler = useContext(RetryContext)
 

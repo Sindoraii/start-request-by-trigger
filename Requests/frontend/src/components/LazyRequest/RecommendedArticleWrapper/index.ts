@@ -1,0 +1,1 @@
+export {RecommendedArticleWrapper} from "./RecommendedArticleWrapper";

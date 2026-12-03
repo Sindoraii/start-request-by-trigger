@@ -1,6 +1,4 @@
-import React from "react";
-
-export const LoadingView:React.FC = () => {
+export const LoadingView = () => {
     return(
         <div>
             Loading...

@@ -1,9 +1,9 @@
-import React, {useEffect} from "react";
+import {useEffect} from "react";
 import {useApiRequestor} from "./hooks/useApiRequestor";
 import {RequestStatusVM} from "./components/RequestStatusVM";
 import {LatestNewsRawDataContext, RetryContext} from "./commons/contexts";
 
-export const LatestNews: React.FC = () => {
+export const LatestNews = () => {
     const ENDPOINT = "http://localhost:3000/lastNews";
     const {latestNews, statuses, retry} = useApiRequestor(ENDPOINT);
 

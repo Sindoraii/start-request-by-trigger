@@ -1,7 +1,7 @@
-import React, {useContext} from "react";
+import {useContext} from "react";
 import {RetryContext} from "../../../../../../commons/contexts";
 
-export const EmptyView:React.FC = () => {
+export const EmptyView = () => {
     const retryHandler = useContext(RetryContext);
 
     return (

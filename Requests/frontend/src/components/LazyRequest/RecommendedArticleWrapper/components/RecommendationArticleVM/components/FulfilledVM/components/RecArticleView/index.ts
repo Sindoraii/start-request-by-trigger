@@ -1,0 +1,1 @@
+export {RecommendationArticleView} from "./RecommendationArticleView";

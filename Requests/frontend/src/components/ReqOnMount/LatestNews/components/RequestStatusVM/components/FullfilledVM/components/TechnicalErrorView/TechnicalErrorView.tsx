@@ -1,7 +1,7 @@
-import React, {useContext} from "react";
+import {useContext} from "react";
 import {RetryContext} from "../../../../../../commons/contexts";
 
-export const TechicalErrorView:React.FC = () => {
+export const TechnicalErrorView= () => {
     const retryHandler = useContext(RetryContext);
 
     return(
